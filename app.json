@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "plugins": [
+      "expo-router",
+      "expo-splash-screen"
+    ],
+    "splash": {
+      "image": "./assets/Loading.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "name": "runmore",
+    "slug": "runmore",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "46fcac03-bf2b-4fc3-abe2-0b93d23c5711"
+      }
+    }
+  }
+}
